@@ -1,0 +1,46 @@
+{
+  "author": "Xi Xu",
+  "description": "Fast, secure, and modern IP address geolocation lookup service built with Cloudflare Workers. Provides comprehensive location data, ISP information, timezone detection, and more for IPv4, IPv6 addresses, and domain names via web interface and REST API.",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "cloudflare-workers",
+    "ip-lookup",
+    "ip-address-lookup",
+    "geolocation",
+    "geolocation-api",
+    "ip-geolocation",
+    "edge-computing",
+    "serverless",
+    "ipv4",
+    "ipv6",
+    "dns-lookup",
+    "reverse-dns",
+    "isp-lookup",
+    "ip-location",
+    "ip-api",
+    "what-is-my-ip",
+    "ip-info",
+    "location-api"
+  ],
+  "license": "MIT",
+  "main": "src/worker.js",
+  "name": "ip-address-lookup",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xixu-me/IP-Address-Lookup"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "tail": "wrangler tail",
+    "test": "wrangler dev --test"
+  },
+  "version": "1.0.0"
+}
